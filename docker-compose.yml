@@ -1,0 +1,19 @@
+services:
+
+  service-a:
+    build:
+      context: ./services/service-a
+    container_name: service-a
+    restart: unless-stopped
+
+  service-b:
+    build:
+      context: ./services/service-b
+    container_name: service-b
+    restart: unless-stopped
+
+  service-c:
+    build:
+      context: ./services/service-c
+    container_name: service-c
+    restart: unless-stopped
